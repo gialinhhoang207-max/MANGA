@@ -112,6 +112,13 @@ const mangaData = [
     cover: CLOUD + "[Chimee_House_(Takapi)]_Ramuko_Roshutsu_Monogatari/cover.jpg",
     baseFolder: CLOUD + "[Chimee_House_(Takapi)]_Ramuko_Roshutsu_Monogatari/",
     totalChapters: 2
+  },  
+  {  
+    id: "manga17",
+    title: "(Charu) Exposed Girl Game A (Grayscale Version)",
+    cover: CLOUD + "(Charu)_Exposed_Girl_Game_A_(Grayscale_Version)/cover.jpg",
+    baseFolder: CLOUD + "(Charu)_Exposed_Girl_Game_A_(Grayscale_Version)/",
+    totalChapters: 1
   }
 ];
 
