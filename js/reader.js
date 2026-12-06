@@ -83,6 +83,7 @@ const chapterFolder = `${manga.baseFolder}chap${chapNumber}/`;
 console.log("Đang load từ:", chapterFolder);
 
 const extensions = ["jpg"];
+const BATCH_SIZE = 50;
 
 function generateFileNames(pageNumber) {
 
@@ -96,9 +97,6 @@ function generateFileNames(pageNumber) {
 
   return [...new Set(names)];
 }
-
-let pageIndex = 1;
-let stop = false;
 
 
 function createPageButton(pageNumber) {
@@ -121,9 +119,7 @@ function createPageButton(pageNumber) {
 }
 
 
-async function loadPage(pageNumber) {
-
-  if (stop) return;
+async function tryLoadSinglePage(pageNumber) {
 
   const fileNames = generateFileNames(pageNumber);
 
@@ -145,13 +141,7 @@ async function loadPage(pageNumber) {
         img.id = "page-" + pageNumber;
         img.setAttribute("data-page", pageNumber);
 
-        reader.appendChild(img);
-
-        createPageButton(pageNumber);
-
-        pageIndex++;
-        loadPage(pageIndex);
-        return;
+        return { pageNumber, img, ok: true };
 
       } catch {
         // thử tiếp
@@ -159,14 +149,45 @@ async function loadPage(pageNumber) {
     }
   }
 
-  stop = true;
+  return { pageNumber, ok: false };
+}
 
-  if (pageNumber === 1) {
+
+async function loadAllPages() {
+
+  let startPage = 1;
+  let stop = false;
+  let loadedCount = 0;
+
+  while (!stop) {
+
+    const batch = [];
+    for (let i = 0; i < BATCH_SIZE; i++) {
+      batch.push(tryLoadSinglePage(startPage + i));
+    }
+
+    const results = await Promise.all(batch);
+
+    for (const res of results) {
+      if (res.ok) {
+        reader.appendChild(res.img);
+        createPageButton(res.pageNumber);
+        loadedCount++;
+      } else {
+        stop = true;
+        break;
+      }
+    }
+
+    startPage += BATCH_SIZE;
+  }
+
+  if (loadedCount === 0) {
     reader.innerHTML = "<h3>Không tìm thấy ảnh trong chapter này</h3>";
   }
 }
 
-loadPage(pageIndex);
+loadAllPages();
 
 
 /* =====================================================
