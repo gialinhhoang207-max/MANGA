@@ -126,6 +126,13 @@ const mangaData = [
     cover: CLOUD + "[Yamamoto_Naoki]_Hotta_4/cover.jpg",
     baseFolder: CLOUD + "[Yamamoto_Naoki]_Hotta_4/",
     totalChapters: 16
+  },  
+  {  
+    id: "manga19",
+    title: "[Yamamoto Naoki] Saishin sakuhin-shū",
+    cover: CLOUD + "[Yamamoto_Naoki]_Saishin_sakuhin-shū/cover.jpg",
+    baseFolder: CLOUD + "[Yamamoto_Naoki]_Saishin_sakuhin-shū/",
+    totalChapters: 8
   }
 ];
 
