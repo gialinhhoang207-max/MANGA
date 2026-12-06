@@ -95,8 +95,8 @@ const mangaData = [
   {  
     id: "manga14",
     title: "[Yamamoto Naoki] Hotta 2",
-    cover: CLOUD + "[Yamamoto Naoki] Hotta 2/cover.jpg",
-    baseFolder: CLOUD + "[Yamamoto Naoki] Hotta 2/",
+    cover: CLOUD + "[Yamamoto_Naoki]_Hotta_2/cover.jpg",
+    baseFolder: CLOUD + "[Yamamoto_Naoki]_Hotta_2/",
     totalChapters: 11
   }
 ];
