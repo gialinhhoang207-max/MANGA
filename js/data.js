@@ -119,6 +119,13 @@ const mangaData = [
     cover: CLOUD + "(Charu)_Exposed_Girl_Game_A_(Grayscale_Version)/cover.jpg",
     baseFolder: CLOUD + "(Charu)_Exposed_Girl_Game_A_(Grayscale_Version)/",
     totalChapters: 1
+  },  
+  {  
+    id: "manga18",
+    title: "[Yamamoto Naoki] Hotta 4",
+    cover: CLOUD + "[Yamamoto_Naoki]_Hotta_4/cover.jpg",
+    baseFolder: CLOUD + "[Yamamoto_Naoki]_Hotta_4/",
+    totalChapters: 16
   }
 ];
 
