@@ -91,6 +91,13 @@ const mangaData = [
     cover: CLOUD + "[valssu_(Charu)]_Konyoku_Rotenburo_de_Bishoujo_Futari_kara_are_o_Misete_to_Onegai_Sareta_Hanashi/cover.jpg",
     baseFolder: CLOUD + "[valssu_(Charu)]_Konyoku_Rotenburo_de_Bishoujo_Futari_kara_are_o_Misete_to_Onegai_Sareta_Hanashi/",
     totalChapters: 6
+  },  
+  {  
+    id: "manga14",
+    title: "[Yamamoto Naoki] Hotta 2",
+    cover: CLOUD + "[Yamamoto Naoki] Hotta 2/cover.jpg",
+    baseFolder: CLOUD + "[Yamamoto Naoki] Hotta 2/",
+    totalChapters: 11
   }
 ];
 
