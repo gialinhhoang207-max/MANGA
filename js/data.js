@@ -133,6 +133,13 @@ const mangaData = [
     cover: CLOUD + "[Yamamoto_Naoki]_Saishin_sakuhin-shū/cover.jpg",
     baseFolder: CLOUD + "[Yamamoto_Naoki]_Saishin_sakuhin-shū/",
     totalChapters: 8
+  },  
+  {  
+    id: "manga20",
+    title: "[valssu (Charu)] Melon ga Chou Shindou!",
+    cover: CLOUD + "[valssu_(Charu)]_Melon_ga_Chou_Shindou!/cover.jpg",
+    baseFolder: CLOUD + "[valssu_(Charu)]_Melon_ga_Chou_Shindou!/",
+    totalChapters: 19
   }
 ];
 
