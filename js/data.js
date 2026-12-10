@@ -140,6 +140,13 @@ const mangaData = [
     cover: CLOUD + "[valssu_(Charu)]_Melon_ga_Chou_Shindou!/cover.jpg",
     baseFolder: CLOUD + "[valssu_(Charu)]_Melon_ga_Chou_Shindou!/",
     totalChapters: 19
+  },  
+  {  
+    id: "manga21",
+    title: "Roshutsu Otome Chichi Comic",
+    cover: CLOUD + "Roshutsu_Otome_Chichi_Comic/cover.jpg",
+    baseFolder: CLOUD + "Roshutsu_Otome_Chichi_Comic/",
+    totalChapters: 4
   }
 ];
 
