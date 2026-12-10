@@ -147,6 +147,13 @@ const mangaData = [
     cover: CLOUD + "Roshutsu_Otome_Chichi_Comic/cover.jpg",
     baseFolder: CLOUD + "Roshutsu_Otome_Chichi_Comic/",
     totalChapters: 4
+  },  
+  {  
+    id: "manga22",
+    title: "Roshutsu Otome Comic",
+    cover: CLOUD + "Roshutsu_Otome_Comic/cover.jpg",
+    baseFolder: CLOUD + "Roshutsu_Otome_Comic/",
+    totalChapters: 2
   }
 ];
 
