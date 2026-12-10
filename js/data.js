@@ -163,7 +163,6 @@ const mangaData = [
     totalChapters: 3
   }
 ];
-];
 
 
 
