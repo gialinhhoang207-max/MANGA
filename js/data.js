@@ -154,7 +154,15 @@ const mangaData = [
     cover: CLOUD + "Roshutsu_Otome_Comic/cover.jpg",
     baseFolder: CLOUD + "Roshutsu_Otome_Comic/",
     totalChapters: 2
+  },  
+  {  
+    id: "manga23",
+    title: "R-Otome _ Exhibitionistic Girls",
+    cover: CLOUD + "R-Otome_Exhibitionistic_Girls/cover.jpg",
+    baseFolder: CLOUD + "R-Otome_Exhibitionistic_Girls/",
+    totalChapters: 3
   }
+];
 ];
 
 
