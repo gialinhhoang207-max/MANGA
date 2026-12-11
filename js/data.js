@@ -161,6 +161,13 @@ const mangaData = [
     cover: CLOUD + "R-Otome_Exhibitionistic_Girls/cover.jpg",
     baseFolder: CLOUD + "R-Otome_Exhibitionistic_Girls/",
     totalChapters: 3
+  },  
+  {  
+    id: "manga24",
+    title: "R-Otome_Akane, Kaori, Miyuki, Rena, Yuka, Yuuna",
+    cover: CLOUD + "R-Otome_Akane,_Kaori,_Miyuki,_Rena,_Yuka,_Yuuna/cover.jpg",
+    baseFolder: CLOUD + "R-Otome_Akane,_Kaori,_Miyuki,_Rena,_Yuka,_Yuuna/",
+    totalChapters: 7
   }
 ];
 
