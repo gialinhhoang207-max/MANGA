@@ -2,6 +2,7 @@
 <html>
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Reader</title>
   <link rel="stylesheet" href="css/style.css">
 
@@ -60,21 +61,73 @@
     .bottom-nav {
       margin-top: 40px;
     }
+
+    /* ===== Full-bleed Reader & Chrome Auto-hide ===== */
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: #000;
+    }
+
+    #reader-container {
+      width: 100%;
+      max-width: 100%;
+      margin: 0;
+      padding: 0;
+    }
+
+    #reader,
+    #reader img {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      margin: 0;
+      padding: 0;
+      border-radius: 0;
+    }
+
+    .reader-chrome {
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .reader-chrome.is-hidden {
+      transform: translateY(-100%);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    #scrollTopBtn {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 9999;
+      width: 44px;
+      height: 44px;
+      border: none;
+      border-radius: 999px;
+      background: rgba(34, 34, 34, 0.85);
+      color: #fff;
+      font-size: 20px;
+      cursor: pointer;
+    }
   </style>
 </head>
 
 <body>
 
-<div id="header"></div>
+<div id="header" class="reader-chrome"></div>
 
 <script src="js/header.js"></script>
 
 <div id="reader-container">
 
-  <div id="reader-header"></div>
+  <div id="reader-header" class="reader-chrome"></div>
 
   <!-- ===== NÚT CHUYỂN CHAP TRÊN ===== -->
-  <div class="chapter-nav top-nav">
+  <div class="chapter-nav top-nav reader-chrome">
     <button class="prevChap">← Chap trước</button>
     <span class="chapInfo"></span>
     <button class="nextChap">Chap sau →</button>
@@ -83,7 +136,7 @@
   <div id="reader"></div>
 
   <!-- ===== NÚT CHUYỂN CHAP DƯỚI ===== -->
-  <div class="chapter-nav bottom-nav">
+  <div class="chapter-nav bottom-nav reader-chrome">
     <button class="prevChap">← Chap trước</button>
     <span class="chapInfo"></span>
     <button class="nextChap">Chap sau →</button>
@@ -98,6 +151,9 @@
   <div id="pageList"></div>
 </div>
 
+<!-- ===== Nút cuộn lên đầu trang ===== -->
+<button id="scrollTopBtn" type="button" aria-label="Lên đầu trang">⌃</button>
+
 <script src="js/data.js"></script>
 
 <script>
@@ -109,7 +165,7 @@
     localStorage.setItem("lastRead_" + id, chap);
   }
 
-  const manga = mangaData.find(m => m.id === id);
+  const manga = typeof mangaData !== "undefined" ? mangaData.find(m => m.id === id) : null;
 
   if (manga) {
     const header = document.getElementById("reader-header");
@@ -135,6 +191,24 @@
     pageList.style.display =
       pageList.style.display === "block" ? "none" : "block";
   };
+
+  /* ===== Auto-hide Chrome on Scroll ===== */
+
+  let lastScrollY = window.scrollY;
+  const chromeEls = document.querySelectorAll(".reader-chrome");
+
+  window.addEventListener("scroll", () => {
+    const currentY = window.scrollY;
+    const shouldHide = currentY > 120 && currentY > lastScrollY;
+    chromeEls.forEach(el => el.classList.toggle("is-hidden", shouldHide));
+    lastScrollY = currentY;
+  }, { passive: true });
+
+  /* ===== Scroll to Top ===== */
+
+  document.getElementById("scrollTopBtn").addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
 </script>
 
 <script src="js/reader.js" defer></script>
