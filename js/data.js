@@ -196,6 +196,13 @@ const mangaData = [
     cover: CLOUD + "Roshutsu_Otome_Voice_comic/cover.jpg",
     baseFolder: CLOUD + "Roshutsu_Otome_Voice_comic/",
     totalChapters: 2
+  },  
+  {  
+    id: "manga29",
+    title: "KICHIKU HERO",
+    cover: CLOUD + "KICHIKU_HERO/cover.jpg",
+    baseFolder: CLOUD + "KICHIKU_HERO/",
+    totalChapters: 15
   }
 ];
 
