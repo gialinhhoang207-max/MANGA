@@ -210,6 +210,13 @@ const mangaData = [
     cover: CLOUD + "Sumata_dake_tte_Itta_no_ni…_Nurutto_Sounyuusarechatta_Yuutousei_no_Omocha/cover.jpg",
     baseFolder: CLOUD + "Sumata_dake_tte_Itta_no_ni…_Nurutto_Sounyuusarechatta_Yuutousei_no_Omocha/",
     totalChapters: 3
+  },  
+  {  
+    id: "manga31",
+    title: "Aimai na Bokura Kanojo wa Tabun, Korekara Mechakucha Sex Suru",
+    cover: CLOUD + "Aimai_na_Bokura_Kanojo_wa_Tabun,_Korekara_Mechakucha_Sex_Suru/cover.jpg",
+    baseFolder: CLOUD + "Aimai_na_Bokura_Kanojo_wa_Tabun,_Korekara_Mechakucha_Sex_Suru/",
+    totalChapters: 3
   }
 ];
 
