@@ -203,6 +203,13 @@ const mangaData = [
     cover: CLOUD + "KICHIKU_HERO/cover.jpg",
     baseFolder: CLOUD + "KICHIKU_HERO/",
     totalChapters: 15
+  },  
+  {  
+    id: "manga30",
+    title: "Sumata dake tte Itta no ni… Nurutto Sounyuusarechatta Yuutousei no Omocha",
+    cover: CLOUD + "Sumata_dake_tte_Itta_no_ni…_Nurutto_Sounyuusarechatta_Yuutousei_no_Omocha/cover.jpg",
+    baseFolder: CLOUD + "Sumata_dake_tte_Itta_no_ni…_Nurutto_Sounyuusarechatta_Yuutousei_no_Omocha/",
+    totalChapters: 3
   }
 ];
 
