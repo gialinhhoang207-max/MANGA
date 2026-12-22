@@ -175,21 +175,21 @@ const mangaData = [
     cover: CLOUD + "Roshutsu_Otome_Fantasy/cover.jpg",
     baseFolder: CLOUD + "Roshutsu_Otome_Fantasy/",
     totalChapters: 2
-  }},  
+  },  
   {  
     id: "manga26",
     title: "Roshutsu Otome Kyou Comic",
     cover: CLOUD + "Roshutsu_Otome_Kyou_Comic/cover.jpg",
     baseFolder: CLOUD + "Roshutsu_Otome_Kyou_Comic/",
     totalChapters: 1
-  }},  
+  },  
   {  
     id: "manga27",
     title: "RRoshutsu Otome Speed",
     cover: CLOUD + "Roshutsu_Otome_Speed/cover.jpg",
     baseFolder: CLOUD + "Roshutsu_Otome_Speed/",
     totalChapters: 1
-  }},  
+  },  
   {  
     id: "manga28",
     title: "Roshutsu Otome Voice comic",
