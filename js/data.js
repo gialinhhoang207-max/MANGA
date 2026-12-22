@@ -217,6 +217,13 @@ const mangaData = [
     cover: CLOUD + "Aimai_na_Bokura_Kanojo_wa_Tabun,_Korekara_Mechakucha_Sex_Suru/cover.jpg",
     baseFolder: CLOUD + "Aimai_na_Bokura_Kanojo_wa_Tabun,_Korekara_Mechakucha_Sex_Suru/",
     totalChapters: 3
+  },  
+  {  
+    id: "manga32",
+    title: "Muboubi Datta Koro",
+    cover: CLOUD + "Muboubi_Datta_Koro/cover.jpg",
+    baseFolder: CLOUD + "Muboubi_Datta_Koro/",
+    totalChapters: 2
   }
 ];
 
