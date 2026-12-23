@@ -224,19 +224,12 @@ const mangaData = [
     cover: CLOUD + "Muboubi_Datta_Koro/cover.jpg",
     baseFolder: CLOUD + "Muboubi_Datta_Koro/",
     totalChapters: 2
+  },  
+  {  
+    id: "manga33",
+    title: "Tsukuyomi",
+    cover: CLOUD + "Mutsukuyomi/cover.jpg",
+    baseFolder: CLOUD + "tsukuyomi/",
+    totalChapters: 6
   }
 ];
-
-
-
-
-
-
-
-
-
-
-
-
-
-
