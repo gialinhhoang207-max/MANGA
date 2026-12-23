@@ -228,8 +228,15 @@ const mangaData = [
   {  
     id: "manga33",
     title: "Tsukuyomi",
-    cover: CLOUD + "Mutsukuyomi/cover.jpg",
+    cover: CLOUD + "tsukuyomi/cover.jpg",
     baseFolder: CLOUD + "tsukuyomi/",
     totalChapters: 6
+  },  
+  {  
+    id: "manga34",
+    title: "Ane Taiken Jogakuryou _ Older Sister Experience",
+    cover: CLOUD + "Ane_Taiken_Jogakuryou___Older_Sister_Experience/cover.jpg",
+    baseFolder: CLOUD + "Ane_Taiken_Jogakuryou___Older_Sister_Experience/",
+    totalChapters: 1
   }
 ];
